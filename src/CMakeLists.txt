@@ -3,4 +3,5 @@ target_sources(junk PUBLIC
     vector.c
     random.c
     queue.c
+    map.c
 )
